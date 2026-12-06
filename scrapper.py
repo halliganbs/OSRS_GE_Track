@@ -5,7 +5,8 @@ from osrsbox import items_api
 import json
 
 items = items_api.load()
-
+headers = {"User-Agent":"GE tracker - @AmishTomato on Discord",
+           "From":"halliganbs@msoe.edu"}
 
 def get_item_value(item_name, item_id):
     """
