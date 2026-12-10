@@ -17,15 +17,27 @@ def get_item_value(item_name, item_id):
     resp = requests.get(get_url, headers=headers)
     campbles = BeautifulSoup(resp.text, "html.parser")
     noodle = campbles.find('div', {'class':'stats'})
-    item_value = int(noodle.find('h3').find('span').contents[0].split()[0].replace(',', ""))
+    if noodle:
+        item_value = noodle.find('h3').find('span')['title'].replace(',',"")
+    else:
+        item_value = 1
+    return item_value
+
+def get_value(item_link):
+    resp = requests.get(item_link, headers=headers)
+    progresso = BeautifulSoup(resp.text, "html.parser")
+    noodle = progresso.find('div', {'class':'stats'})
+    if noodle:
+        item_value = noodle.find('h3').find('span')['title'].replace(',',"")
+    else:
+        item_value = 1
     return item_value
 
 def get_gphr(boss, boss_link):
     """
     gets selectted boss's gp/hr
     """
-    link = boss_link[boss]
-    response = requests.get(link, headers=headers)
+    response = requests.get(boss_link, headers=headers)
     soup = BeautifulSoup(response.text, "html.parser")
-    gphr = int(soup.find("span", {"class":"coins coins-pos"}).contents[0].replace(',', ""))
+    gphr = soup.find("span", {"class":"coins coins-pos"}).contents[0].replace(',', "")
     return gphr

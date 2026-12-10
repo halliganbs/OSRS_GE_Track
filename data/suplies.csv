@@ -1,20 +1,20 @@
-﻿name,item_id
-Super combat potion(4),12695
-Shark,385
-Anglerfish,13441
-Ranging potion(4),2444
-Prayer potion(4),2434
-Cooked karambwan,3144
-Zulrah's scales,12934
-Amethyst dart,25849
-Dragon dart,11230
-Ruby dragon bolts €,21944
-Diamond dragon bolts €,21946
-Saradomin brew(4),6685
-Super restore(4),3024
-Stamina potion(4),12625
-Extended super antifire(4),22209
-Extended anti-venom+(4),29824
-Antidote++(4),5952
-Divine ranging potion(4),23733
-Magic potion(4),3040
+﻿name,item_id,item_code
+Super combat potion(4),12695,scb
+Shark,385,s
+Anglerfish,13441,a
+Ranging potion(4),2444,rp
+Prayer potion(4),2434,pp
+Cooked karambwan,3144,k
+Zulrah's scales,12934,zs
+Amethyst dart,25849,ad
+Dragon dart,11230,dd
+Ruby dragon bolts €,21944,rdb
+Diamond dragon bolts €,21946,ddb
+Saradomin brew(4),6685,sb
+Super restore(4),3024,sr
+Stamina potion(4),12625,sp
+Extended super antifire(4),22209,esa
+Extended anti-venom+(4),29824,eav
+Antidote++(4),5952,app
+Divine ranging potion(4),23733,drp
+Magic potion(4),3040,mp
