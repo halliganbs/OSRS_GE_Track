@@ -1,0 +1,11 @@
+numpy
+pandas
+
+matplotlib
+
+plotly
+dash
+requests
+beautifulsoup4
+confluent-kafka
+# osrsbox
